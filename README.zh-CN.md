@@ -17,6 +17,7 @@
 <a href="https://apps.apple.com/app/id6759006686"><img src="media/app-store.svg" width="210" alt="iPhone and iPad — App Store" /></a>
 <a href="https://play.google.com/store/apps/details?id=app.dodo.jaman"><img src="media/google-play.svg" width="210" alt="Android — Google Play" /></a>
 <a href="https://apps.apple.com/app/id6759006686"><img src="media/mac-app-store.svg" width="210" alt="macOS — Mac App Store" /></a>
+<a href="https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.1/dodo-setup-1.0.1.exe"><img src="media/windows.svg" width="210" alt="Windows — GitHub（测试版）" /></a>
 </p>
 
 **Windows 10 和 11 · Beta：**[下载 DoDo Windows 版 1.0.1](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.1/dodo-setup-1.0.1.exe) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)
