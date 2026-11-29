@@ -8,7 +8,7 @@ Use `dodoapp://import?url=…` to open DoDo and offer to add a user's configurat
 
 The mobile examples below describe iOS 2.2.0 and Android APK 2.2.0 (2107); the `add/` standard below needs iOS 2.5 or later. Do not assume every command is available on macOS; see [platform compatibility](compatibility.md).
 
-**Windows:** DoDo for Windows 1.0.0 (beta) does not open links such as `dodoapp://…` yet. Ask Windows users to copy the subscription link or key and paste it on the DoDo home screen. Opening DoDo from links is planned for a Windows update. [DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)
+**Windows:** starting with DoDo for Windows 1.0.1 (beta), `dodoapp://` links from the browser and Telegram open DoDo and add the key. A link never turns the VPN on. Version 1.0.0 updates itself to 1.0.1. [DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [website guide](https://dodoproxy.app/en/windows/)
 
 ## Recommended import link
 

@@ -10,7 +10,8 @@
 
 | 平台 | 版本与日期 | 改动与状态 |
 | --- | --- | --- |
-| Windows | [1.0.0（Beta）· 2026 年 11 月 29 日](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) | DoDo Windows 版的第一个版本，适用于 Windows 10 和 11（64 位）的测试版：与 iPhone 和 Mac 使用相同的密钥和订阅，搭载我们基于 Xray 的新内核（Beta），提供 Kill Switch、DNS 与 IPv6 泄漏防护、按程序分流、服务器延迟检测和“最快的服务器”、托盘图标及自动更新。安装程序尚未进行代码签名。[Windows 版指南](windows.zh-CN.md) · [网站安装说明](https://dodoproxy.app/windows/)。 |
+| Windows | [1.0.1（Beta）· 2026 年 11 月 29 日](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) | 来自浏览器和 Telegram 的 `dodoapp://` 链接会打开 DoDo 并添加密钥，链接永远不会开启 VPN。订阅会自动迁移到新地址：通过服务商的备用地址、经由 VPN 下载或 DoDo 签名的迁移目录。无法添加密钥时，DoDo 会说明原因，并提供“重试”和联系服务商客服的按钮；粘贴密钥时前后多余的文字会被移除。刷新后保留所选服务器，列表会滚动到该服务器。新增“延迟检测”页面（测试地址、超时），密钥的服务器可按延迟或名称排序。连接时应用服务商和链接中的路由规则。1.0.0 版会自动更新。[Windows 版指南](windows.zh-CN.md) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)。 |
+| Windows | [1.0.0（Beta）· 2026 年 11 月 29 日](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) | DoDo Windows 版的第一个版本，适用于 Windows 10 和 11（64 位）的测试版：与 iPhone 和 Mac 使用相同的密钥和订阅，搭载我们基于 Xray 的新内核（Beta），提供 Kill Switch、DNS 与 IPv6 泄漏防护、按程序分流、服务器延迟检测和“最快的服务器”、托盘图标及自动更新。安装程序尚未进行代码签名。[Windows 版指南](windows.zh-CN.md) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)。 |
 | iOS / iPadOS | [2.5.4（127）· 2026 年 11 月 26 日](https://apps.apple.com/app/id6759006686) | 已在 App Store 上架。在服务商为俄罗斯网站和其他网站分别设置 DNS 的配置中，DNS 查询不再绕过 VPN；修复了服务商留空部分设置的服务器出现“此配置暂不受内核支持”的问题；“自动选择”会跳过不可用或配置错误的服务器；带额外流量伪装的 XHTTP 服务器现在可以连接并显示延迟；支持更多 Remnawave 面板的服务器设置（带数据包范围的分片、链接中的 mKCP 和 WebSocket 参数、带多路复用的 Hysteria）；基于 Xray 的新内核（Beta）与 Xray 26.11.9 的一致性进一步提高。 |
 | iOS / iPadOS | [2.5.2（124）· 2026 年 11 月 25 日](https://dodoproxy.app/zh-CN/updates/#ios-2-5-2-124) | 已在 App Store 上架。搭载我们基于 Xray 的新内核（Beta）的重大更新：DoDo 助手、DoDo 备用通道、Kill Switch、主屏幕和锁定屏幕小组件、控制中心开关、更快的延迟检测、服务商更换订阅地址时订阅自动迁移、新的 `dodoapp://add/…` 链接标准、在同一 Wi-Fi 网络中共享 VPN，以及将订阅发送到 Android TV。已移除：VPN 连接和断开通知，以及 iPhone 上的 WireGuard 密钥。适用于 iOS 15 及更新版本；小组件和 Live Activity 需要 iOS 16.1。 |
 | iOS / iPadOS | [2.2.2（113）· 2026 年 11 月 12 日](ios-2.2.2.zh-CN.md) | 已在 App Store 上架。改进完整 JSON 的 env/version、HTTP GET/HEAD、Hysteria2 地理数据、DNS/有限 FakeDNS、FinalMask 和分片。 |
@@ -22,7 +23,7 @@ Android 记录指网站上的签名 APK，并不表示 Google Play 已开始新�
 
 部分 HUAWEI 设备仍可能无法识别包含受保护链接的密集二维码，请使用剪贴板或手动输入。Android 服务商动态及定向 push 尚未启用。
 
-基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在准备中，不能根据 iOS 版本推断其已在 Mac App Store 发布。新版 DoDo Android 正在开发中。DoDo Windows 版是从 GitHub 下载的测试版（[发布页面](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)），之后将上架 Microsoft Store 并提供代码签名的安装程序。[兼容性页面](compatibility.zh-CN.md)区分可用、部分支持和计划中的功能。服务商注册和控制台仍处于抢先体验；2.2.1 本身不能证明新的 provider-ID 统计已上线。
+基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在准备中，不能根据 iOS 版本推断其已在 Mac App Store 发布。新版 DoDo Android 正在开发中。DoDo Windows 版是从 GitHub 下载的测试版（[发布页面](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)），之后将上架 Microsoft Store 并提供代码签名的安装程序。[兼容性页面](compatibility.zh-CN.md)区分可用、部分支持和计划中的功能。服务商注册和控制台仍处于抢先体验；2.2.1 本身不能证明新的 provider-ID 统计已上线。
 
 ## 想法、错误与集成请求
 
@@ -55,4 +56,4 @@ Android 记录指网站上的签名 APK，并不表示 Google Play 已开始新�
 
 [DoDo 社区 — @dododeveloper](https://t.me/dododeveloper) · [新闻 — @dodoproxy](https://t.me/dodoproxy)
 
-来源：[更新记录](https://dodoproxy.app/updates/) · [反馈板](https://dodoproxy.app/feedback/) · [App Store](https://apps.apple.com/app/id6759006686) · [GitHub 上的 DoDo Windows 版](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0)
+来源：[更新记录](https://dodoproxy.app/updates/) · [反馈板](https://dodoproxy.app/feedback/) · [App Store](https://apps.apple.com/app/id6759006686) · [GitHub 上的 DoDo Windows 版](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1)

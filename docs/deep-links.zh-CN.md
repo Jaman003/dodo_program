@@ -8,7 +8,7 @@
 
 下列移动端说明以 iOS 2.2.0 和 Android APK 2.2.0 (2107) 为基准；下文的 `add/` 标准需要 iOS 2.5 或更新版本。不要据此推断 macOS 支持所有命令，请查看[平台兼容性](compatibility.zh-CN.md)。
 
-**Windows**：DoDo Windows 版 1.0.0（Beta）暂时无法打开 `dodoapp://…` 这类链接。请让 Windows 用户复制订阅链接或密钥，并粘贴到 DoDo 主屏幕。通过链接打开 DoDo 的功能计划在后续 Windows 更新中提供。[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)
+**Windows**：自 DoDo Windows 版 1.0.1（Beta）起，来自浏览器和 Telegram 的 `dodoapp://` 链接会打开 DoDo 并添加密钥。链接永远不会开启 VPN。1.0.0 版会自动更新到 1.0.1。[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)
 
 ## 推荐的导入链接
 

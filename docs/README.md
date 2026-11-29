@@ -16,7 +16,7 @@
 
 DoDo is an Xray-based client for keys and configurations from your provider or your own server. It does not include free servers or sell VPN access. Ordinary import and VPN use do not depend on a provider-console account.
 
-For users: install from the [official download links](../README.md#download), add a supported key using the clipboard, manual input or QR scanner, choose a server and approve the system VPN request. On Windows, follow the [DoDo for Windows guide](windows.md) for the test version 1.0.0 ([GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)). If something fails, start with [diagnostics](diagnostics.md). Never publish your personal configuration URL or an unredacted log.
+For users: install from the [official download links](../README.md#download), add a supported key using the clipboard, manual input or QR scanner, choose a server and approve the system VPN request. On Windows, follow the [DoDo for Windows guide](windows.md) for the test version 1.0.1 ([GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [website guide](https://dodoproxy.app/en/windows/)). If something fails, start with [diagnostics](diagnostics.md). Never publish your personal configuration URL or an unredacted log.
 
 For providers: start with [integration](integration.md), add an [Open in DoDo button](deep-links.md), and test a real connection on each target platform.
 
@@ -24,7 +24,7 @@ For providers: start with [integration](integration.md), add an [Open in DoDo bu
 
 | Guide | What you will find |
 | --- | --- |
-| [DoDo for Windows](windows.md) | Test version 1.0.0: requirements, download, SmartScreen, features, updates and removal |
+| [DoDo for Windows](windows.md) | Test version 1.0.1: requirements, download, SmartScreen, features, updates and removal |
 | [iOS 2.2.2 (113) notes](ios-2.2.2.md) | Historical page written before the release: full JSON env/version, HTTP checks, DNS and FinalMask |
 | [Provider integration](integration.md) | Response formats, full JSON, headers, auto-update interval and HWID |
 | [Protocols and transports](protocols.md) | VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5, WireGuard, TLS / REALITY and limits |
@@ -43,7 +43,7 @@ For providers: start with [integration](integration.md), add an [Open in DoDo bu
 - **Limited / early access** means there are format, device or rollout restrictions.
 - **In development / not available** means it should not be promised to customers yet.
 
-Feature tables use the iOS 2.2.0 and Android APK 2.2.0 (2107) baseline unless stated otherwise. The App Store now has iOS **2.5.4 (127)**, released on **26 November 2026**; since version 2.5, iOS runs on our new Xray-based core (beta). DoDo for Windows **1.0.0**, a test version (beta), was published on **29 November 2026** ([GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)). A version number alone does not confirm deployment of newer provider-console features. See [compatibility](compatibility.md) and [release history](updates-feedback.md).
+Feature tables use the iOS 2.2.0 and Android APK 2.2.0 (2107) baseline unless stated otherwise. The App Store now has iOS **2.5.4 (127)**, released on **26 November 2026**; since version 2.5, iOS runs on our new Xray-based core (beta). DoDo for Windows, a test version (beta), was first published on **29 November 2026**; the current version is **1.0.1** ([GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [website guide](https://dodoproxy.app/en/windows/)). A version number alone does not confirm deployment of newer provider-console features. See [compatibility](compatibility.md) and [release history](updates-feedback.md).
 
 **iOS 2.2.2 (113)** is on the App Store. Its [notes page](ios-2.2.2.md) was written before the release and is kept as history.
 

@@ -6,7 +6,7 @@ English · [Русский](compatibility.ru.md) · [فارسی](compatibility.f
 
 DoDo versions do not gain features at the same time. A successful import, a successful VPN connection and availability in an app store are separate checks.
 
-The feature baseline below is **iOS 2.2.0** and **Android APK 2.2.0 (2107)** unless a row says otherwise. Newer releases since then: iOS **2.2.2 (113)** (12 November 2026), iOS **2.5.2 (124)** (25 November) and the current iOS **2.5.4 (127)** (26 November), both 2.5 versions on our new Xray-based core (beta), plus **DoDo for Windows 1.0.0**, a test version (beta), on 29 November 2026. The iOS app requires iOS 15 or later. A newer version number alone does not confirm publication of every provider integration; see the [release history](updates-feedback.md).
+The feature baseline below is **iOS 2.2.0** and **Android APK 2.2.0 (2107)** unless a row says otherwise. Newer releases since then: iOS **2.2.2 (113)** (12 November 2026), iOS **2.5.2 (124)** (25 November) and the current iOS **2.5.4 (127)** (26 November), both 2.5 versions on our new Xray-based core (beta), plus **DoDo for Windows**, a test version (beta): 1.0.0 and then 1.0.1, both on 29 November 2026. The iOS app requires iOS 15 or later. A newer version number alone does not confirm publication of every provider integration; see the [release history](updates-feedback.md).
 
 ## iOS 2.2.2 (113)
 
@@ -29,32 +29,32 @@ This version is now on the App Store. The table lists the support boundaries doc
 | iPhone / iPad | App Store release; iOS 15+. The current version is 2.5.4 (127), on our new Xray-based core (beta). Device-specific features can require a newer OS or compatible hardware; widgets and Live Activity require iOS 16.1. |
 | Android | The documented downloadable APK is 2.2.0 (2107). Google Play availability is a separate release step. If installed from Google Play, update through the store: signing keys can differ. Do not delete your keys or application data to force an APK update. A new version of DoDo for Android is in development. |
 | macOS | Mac App Store, on the same app page as iPhone. An update on our new Xray-based core, with Kill Switch, is being prepared; until it is published, do not assume its features are in the Mac App Store build. |
-| Windows | DoDo for Windows 1.0.0, a test version (beta), for Windows 10 and 11, 64-bit. Downloaded from GitHub; the installer is not code-signed yet. [Windows guide](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/). |
+| Windows | DoDo for Windows 1.0.1, a test version (beta), for Windows 10 and 11, 64-bit. Downloaded from GitHub; the installer is not code-signed yet. [Windows guide](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [website guide](https://dodoproxy.app/en/windows/). |
 
 Download links and release announcements are on [the website](https://dodoproxy.app/). Use the installed version as the starting point when reporting a problem.
 
 ## Import, routing and daily use
 
-“Limited” means the documented formats and restrictions apply, not support for every possible configuration. A dash (—) in the Windows column means the feature is not documented for Windows 1.0.0 yet; do not assume it is there.
+“Limited” means the documented formats and restrictions apply, not support for every possible configuration. A dash (—) in the Windows column means the feature is not documented for Windows 1.0.1 yet; do not assume it is there.
 
 | Feature | iOS baseline | Android APK baseline | macOS | Windows |
 | --- | --- | --- | --- | --- |
 | URI / Base64 / full Xray JSON | Available, with profile validation | Available; full linked profile is retained | Verify the installed Mac build and profile | Same keys and subscriptions as on iPhone and Mac; paste a link on the home screen |
 | Full-JSON routing and balancers | Limited to supported profiles; not flattened into separate outbounds | Limited to recognized primary protocols and dependencies | New native implementation is a separate release | — |
-| DoDo crypt1 / AGE1 for DoDo | Available | Available by clipboard/manual entry; dense crypt1 QR scanning remains unreliable on some HUAWEI devices | Port to the new Mac version is not confirmed as published | crypt1 links can be pasted on the home screen; `dodoapp://` links do not open the app yet |
+| DoDo crypt1 / AGE1 for DoDo | Available | Available by clipboard/manual entry; dense crypt1 QR scanning remains unreliable on some HUAWEI devices | Port to the new Mac version is not confirmed as published | crypt1 links can be pasted on the home screen; from 1.0.1, `dodoapp://` links from the browser and Telegram open DoDo |
 | `fallback-url` | Available after a successful response supplies the backup | Available; backup must be learned in advance | Not available in the documented published Mac baseline | — |
 | Key metadata and `profile-update-interval` | Available | Available | Check the installed release | — |
-| Routing / autorouting / bundled geodata | Available with format and refresh limits | Available with different refresh intervals | Do not assume mobile parity | — |
-| TCP, DoDo Ping, HTTP GET, HTTP HEAD, ICMP | Available | Available, with profile-specific fallback checks | Check the installed release | Server ping and “Fastest server”; ping settings are being prepared |
+| Routing / autorouting / bundled geodata | Available with format and refresh limits | Available with different refresh intervals | Do not assume mobile parity | Provider and link routing rules apply when connecting (1.0.1); the provider's own geodata files are planned |
+| TCP, DoDo Ping, HTTP GET, HTTP HEAD, ICMP | Available | Available, with profile-specific fallback checks | Check the installed release | Server ping and “Fastest server”; from 1.0.1, a Ping page (test address, timeout) and sorting by ping or name |
 | MTU and IPv4 / IPv6 preference | Available | Available | Check the installed release | MTU and preferred IP in network settings |
 | Live logs, QR sharing and confirmed reset | Available | Available; crypt1 camera limitation above applies | Check the installed release and UI | — |
 | Consented technical error reports | Available, with coverage limits | Available, with coverage limits | Mobile delivery is not implied | — |
 
 See [integration](integration.md), [protocols](protocols.md), [routing](routing.md), [protected links](crypto.md), [fallback addresses](fallback.md) and [diagnostics](diagnostics.md) before enabling a feature for all customers.
 
-## DoDo for Windows 1.0.0 (beta)
+## DoDo for Windows 1.0.1 (beta)
 
-Besides the rows above, the Windows test version has Kill Switch, DNS and IPv6 leak protection, split tunneling by program (through the VPN, without the VPN or blocked), a tray icon, start with Windows, connect on launch, automatic updates that keep keys and settings, and dark and light themes. Sharing the VPN on the local network and sending a subscription to a TV are not part of the Windows version. Links that open DoDo (`dodoapp://…`) do not open the Windows app yet; paste the link on the home screen instead. Details: [DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/).
+Besides the rows above, the Windows test version has Kill Switch, DNS and IPv6 leak protection, split tunneling by program (through the VPN, without the VPN or blocked), a tray icon, start with Windows, connect on launch, automatic updates that keep keys and settings, and dark and light themes. Sharing the VPN on the local network and sending a subscription to a TV are not part of the Windows version. Version 1.0.1 adds `dodoapp://` links from the browser and Telegram that open DoDo and add the key (a link never turns the VPN on), subscriptions that move to a new address by themselves, an explanation with Try again and provider-support buttons when a key can't be added, and keeping the chosen server after a refresh. Details: [DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [website guide](https://dodoproxy.app/en/windows/).
 
 ## How to interpret ping
 

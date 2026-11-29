@@ -19,7 +19,7 @@
 <a href="https://apps.apple.com/app/id6759006686"><img src="media/mac-app-store.svg" width="210" alt="macOS — Mac App Store" /></a>
 </p>
 
-**Windows 10 和 11 · Beta：**[下载 DoDo Windows 版 1.0.0](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.0/dodo-setup-1.0.0.exe) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明（俄语）](https://dodoproxy.app/windows/)
+**Windows 10 和 11 · Beta：**[下载 DoDo Windows 版 1.0.1](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.1/dodo-setup-1.0.1.exe) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)
 
 [官网](https://dodoproxy.app/) · [文档](docs/README.zh-CN.md) · [更新记录](docs/updates-feedback.zh-CN.md) · [反馈](https://dodoproxy.app/feedback/)
 
@@ -36,16 +36,16 @@
 | iPhone 和 iPad | [App Store](https://apps.apple.com/app/id6759006686) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=app.dodo.jaman) · [GitHub 签名 APK](https://github.com/Jaman003/dodo_program/releases/latest/download/DoDo-Android.apk) · [备用下载](https://dodoproxy.app/#download) |
 | Mac | [Mac App Store](https://apps.apple.com/app/id6759006686) |
-| Windows | **测试版（Beta）1.0.0：**[GitHub 安装程序](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.0/dodo-setup-1.0.0.exe) · [发布页面](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明（俄语）](https://dodoproxy.app/windows/) |
+| Windows | **测试版（Beta）1.0.1：**[GitHub 安装程序](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.1/dodo-setup-1.0.1.exe) · [发布页面](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/) |
 
 如果你通过 Google Play 安装了 DoDo，请通过商店更新。直接下载的 APK 可能使用不同签名。**不要为了安装 APK 而卸载应用或删除数据。**
 
-**DoDo Windows 版 1.0.0 是测试版（Beta）**，适用于 Windows 10 和 11（64 位）。安装程序尚未进行代码签名，因此 Windows SmartScreen 可能会显示“Windows 已保护你的电脑”：请点击“更多信息”，然后点击“仍要运行”。上架 Microsoft Store 时将提供签名。安装、功能和卸载方法见 [Windows 版指南](docs/windows.zh-CN.md)。
+**DoDo Windows 版 1.0.1 是测试版（Beta）**，适用于 Windows 10 和 11（64 位）。安装程序尚未进行代码签名，因此 Windows SmartScreen 可能会显示“Windows 已保护你的电脑”：请点击“更多信息”，然后点击“仍要运行”。上架 Microsoft Store 时将提供签名。安装、功能和卸载方法见 [Windows 版指南](docs/windows.zh-CN.md)。
 
 ### 最新动态
 
 - **iPhone 和 iPad：DoDo 2.5.4 已在 App Store 上架**（构建版本 127，2026 年 11 月 26 日）。自 2.5 版起，DoDo 使用我们基于 Xray 的新内核（Beta），并带来 DoDo 助手、DoDo 备用通道、Kill Switch、小组件和更快的延迟检测。2.5.4 版中，在服务商分流 DNS 的配置里 DNS 查询不再绕过 VPN，“自动选择”会跳过不可用的服务器，并支持更多 Remnawave 面板的服务器设置。
-- **Windows：DoDo Windows 版 1.0.0 测试版（Beta）**（2026 年 11 月 29 日）。与 iPhone 和 Mac 使用相同的密钥和订阅，搭载我们基于 Xray 的新内核（Beta），提供 Kill Switch、DNS 与 IPv6 泄漏防护以及按程序分流。[Windows 版指南](docs/windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明（俄语）](https://dodoproxy.app/windows/)
+- **Windows：DoDo Windows 版 1.0.1 测试版（Beta）**（2026 年 11 月 29 日）。首个 Windows 版本 1.0.0 于同一天发布：与 iPhone 和 Mac 使用相同的密钥和订阅，搭载我们基于 Xray 的新内核（Beta），提供 Kill Switch、DNS 与 IPv6 泄漏防护以及按程序分流。1.0.1 版中，来自浏览器和 Telegram 的 `dodoapp://` 链接可以打开 DoDo，订阅会自动迁移到新地址，无法添加密钥时会给出更清楚的说明，并新增“延迟检测”页面以及按延迟或名称排序服务器；1.0.0 会自动更新。[Windows 版指南](docs/windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)
 
 详情见[版本更新记录](docs/updates-feedback.zh-CN.md)。
 
@@ -54,7 +54,7 @@
 - DoDo iOS 2.5.5 正在测试：连接更快，修复网络切换后以及按域名连接的应用出现的问题，并在达到设备数量上限时给出提示。
 - 基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在准备中。
 - 新版 DoDo Android 正在开发中。
-- Windows：可打开 DoDo 的链接、订阅迁移到备用地址、延迟检测设置与排序，之后上架 Microsoft Store 并提供代码签名的安装程序。
+- Windows：上架 Microsoft Store 并提供代码签名的安装程序；之后支持服务商自己的地理数据文件，以及在 DoDo 启动时更新订阅。
 
 ## 日常使用所需的功能
 

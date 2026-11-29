@@ -8,7 +8,7 @@
 
 Примеры ниже относятся к iOS 2.2.0 и Android APK 2.2.0 (2107); стандарту `add/` ниже нужна iOS 2.5 или новее. Не переносите поддержку всех команд автоматически на macOS — смотрите [совместимость платформ](compatibility.ru.md).
 
-**Windows:** DoDo для Windows 1.0.0 (бета) пока не открывает ссылки вида `dodoapp://…`. Попросите пользователей Windows скопировать ссылку на подписку или ключ и вставить её на главном экране DoDo. Открытие DoDo по ссылкам готовится в одном из обновлений для Windows. [DoDo для Windows](windows.ru.md) · [выпуск на GitHub](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [инструкция на сайте](https://dodoproxy.app/windows/)
+**Windows:** начиная с DoDo для Windows 1.0.1 (бета), ссылки `dodoapp://` из браузера и Telegram открывают DoDo и добавляют ключ. Ссылка никогда не включает VPN. Версия 1.0.0 сама обновляется до 1.0.1. [DoDo для Windows](windows.ru.md) · [выпуск на GitHub](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [инструкция на сайте](https://dodoproxy.app/windows/)
 
 ## Рекомендуемая ссылка импорта
 

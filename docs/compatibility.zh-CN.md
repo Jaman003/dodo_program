@@ -6,7 +6,7 @@
 
 DoDo 的各平台不会同时获得所有功能。成功导入、实际 VPN 连接成功和应用商店发布是三个独立的检查结果。
 
-除非某行另有说明，下表以 **iOS 2.2.0** 和 **Android APK 2.2.0 (2107)** 为功能基准。此后已发布 iOS **2.2.2（113）**（2026 年 11 月 12 日）、iOS **2.5.2（124）**（11 月 25 日）和当前的 iOS **2.5.4（127）**（11 月 26 日）——两个 2.5 版本都使用我们基于 Xray 的新内核（Beta）——以及 2026 年 11 月 29 日发布的 **DoDo Windows 版 1.0.0** 测试版（Beta）。iOS 应用要求 iOS 15 或更新版本。更新的版本号本身不代表所有服务商集成功能都已发布，请参阅[版本历史](updates-feedback.zh-CN.md)。
+除非某行另有说明，下表以 **iOS 2.2.0** 和 **Android APK 2.2.0 (2107)** 为功能基准。此后已发布 iOS **2.2.2（113）**（2026 年 11 月 12 日）、iOS **2.5.2（124）**（11 月 25 日）和当前的 iOS **2.5.4（127）**（11 月 26 日）——两个 2.5 版本都使用我们基于 Xray 的新内核（Beta）——以及 2026 年 11 月 29 日先后发布的 **DoDo Windows 版**测试版（Beta）1.0.0 和 1.0.1。iOS 应用要求 iOS 15 或更新版本。更新的版本号本身不代表所有服务商集成功能都已发布，请参阅[版本历史](updates-feedback.zh-CN.md)。
 
 ## iOS 2.2.2（113）
 
@@ -29,32 +29,32 @@ DoDo 的各平台不会同时获得所有功能。成功导入、实际 VPN 连�
 | iPhone / iPad | App Store 版本，支持 iOS 15+。当前版本为 2.5.4（127），使用我们基于 Xray 的新内核（Beta）。部分系统功能需要更新的系统或兼容硬件；小组件和 Live Activity 需要 iOS 16.1。 |
 | Android | 本文记录的可下载 APK 为 2.2.0 (2107)。Google Play 发布是独立步骤。从 Google Play 安装的应用请通过商店更新，签名可能不同。不要为了强行安装 APK 删除密钥或应用数据。新版 DoDo Android 正在开发中。 |
 | macOS | Mac App Store，与 iPhone 共用同一应用页面。基于 Xray 的新内核、带 Kill Switch 的更新正在准备中；在其发布之前，不要认为 Mac App Store 版本已包含这些功能。 |
-| Windows | DoDo Windows 版 1.0.0 测试版（Beta），适用于 Windows 10 和 11（64 位）。从 GitHub 下载，安装程序尚未进行代码签名。[Windows 版指南](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)。 |
+| Windows | DoDo Windows 版 1.0.1 测试版（Beta），适用于 Windows 10 和 11（64 位）。从 GitHub 下载，安装程序尚未进行代码签名。[Windows 版指南](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)。 |
 
 下载链接和发布公告见[网站](https://dodoproxy.app/)。报告问题时，请提供实际安装的版本。
 
 ## 导入、路由与日常使用
 
-「有限支持」指文档所列的格式和限制，并非支持所有可能的配置。Windows 列中的短横线（—）表示该功能尚未在 Windows 1.0.0 中记录，请勿假定其可用。
+「有限支持」指文档所列的格式和限制，并非支持所有可能的配置。Windows 列中的短横线（—）表示该功能尚未在 Windows 1.0.1 中记录，请勿假定其可用。
 
 | 功能 | iOS 基准版本 | Android APK 基准版本 | macOS | Windows |
 | --- | --- | --- | --- | --- |
 | URI / Base64 / 完整 Xray JSON | 可用，需要配置校验 | 可用，保留完整关联配置 | 需检查已安装版本和配置 | 与 iPhone 和 Mac 使用相同的密钥和订阅；可在主屏幕粘贴链接 |
 | 完整 JSON 路由与负载均衡 | 支持兼容配置，不拆成独立出站条目 | 支持已识别的主协议和依赖 | 新原生实现单独发布 | — |
-| DoDo crypt1 / 面向 DoDo 的 AGE1 | 可用 | 可用剪贴板和手动输入；部分 HUAWEI 对密集 crypt1 QR 的识别仍不可靠 | 尚未确认新版 Mac 移植已发布 | 可在主屏幕粘贴 crypt1 链接；`dodoapp://` 链接暂时无法打开应用 |
+| DoDo crypt1 / 面向 DoDo 的 AGE1 | 可用 | 可用剪贴板和手动输入；部分 HUAWEI 对密集 crypt1 QR 的识别仍不可靠 | 尚未确认新版 Mac 移植已发布 | 可在主屏幕粘贴 crypt1 链接；自 1.0.1 起，来自浏览器和 Telegram 的 `dodoapp://` 链接可以打开 DoDo |
 | `fallback-url` | 从成功响应提前取得备用地址后可用 | 可用，必须提前取得备用地址 | 已记录的已发布 Mac 基准版本不可用 | — |
 | 密钥元数据与 `profile-update-interval` | 可用 | 可用 | 检查已安装版本 | — |
-| Routing / autorouting / 内置地理数据 | 可用，有格式与检查间隔限制 | 可用，检查间隔不同 | 不应假定与移动端相同 | — |
-| TCP、DoDo Ping、HTTP GET、HTTP HEAD、ICMP | 可用 | 可用，检查方式取决于配置 | 检查已安装版本 | 服务器延迟检测和“最快的服务器”；延迟检测设置正在准备 |
+| Routing / autorouting / 内置地理数据 | 可用，有格式与检查间隔限制 | 可用，检查间隔不同 | 不应假定与移动端相同 | 连接时应用服务商和链接中的路由规则（1.0.1）；服务商自己的地理数据文件已在计划中 |
+| TCP、DoDo Ping、HTTP GET、HTTP HEAD、ICMP | 可用 | 可用，检查方式取决于配置 | 检查已安装版本 | 服务器延迟检测和“最快的服务器”；自 1.0.1 起提供“延迟检测”页面（测试地址、超时）及按延迟或名称排序 |
 | MTU 与 IPv4 / IPv6 偏好 | 可用 | 可用 | 检查已安装版本 | 网络设置中的 MTU 和首选 IP |
 | 实时日志、QR 分享、确认后重置 | 可用 | 可用，上述 crypt1 相机限制仍适用 | 检查已安装版本和界面 | — |
 | 经同意的技术错误报告 | 可用，覆盖范围有限 | 可用，覆盖范围有限 | 移动端支持不代表 Mac 已支持 | — |
 
 面向所有客户启用功能前，请阅读[集成](integration.zh-CN.md)、[协议](protocols.zh-CN.md)、[路由](routing.zh-CN.md)、[加密链接](crypto.zh-CN.md)、[备用地址](fallback.zh-CN.md)和[诊断](diagnostics.zh-CN.md)。
 
-## DoDo Windows 版 1.0.0（Beta）
+## DoDo Windows 版 1.0.1（Beta）
 
-除上表各行外，Windows 测试版还提供 Kill Switch、DNS 与 IPv6 泄漏防护、按程序分流（走 VPN、不走 VPN 或阻止）、托盘图标、开机自启、启动时自动连接、保留密钥和设置的自动更新，以及深色和浅色主题。Windows 版不包含在本地网络中共享 VPN 和将订阅发送到电视的功能。可打开 DoDo 的链接（`dodoapp://…`）暂时无法打开 Windows 版应用，请在主屏幕粘贴链接。详情：[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)。
+除上表各行外，Windows 测试版还提供 Kill Switch、DNS 与 IPv6 泄漏防护、按程序分流（走 VPN、不走 VPN 或阻止）、托盘图标、开机自启、启动时自动连接、保留密钥和设置的自动更新，以及深色和浅色主题。Windows 版不包含在本地网络中共享 VPN 和将订阅发送到电视的功能。1.0.1 版新增：来自浏览器和 Telegram 的 `dodoapp://` 链接可打开 DoDo 并添加密钥（链接永远不会开启 VPN）；订阅自动迁移到新地址；无法添加密钥时说明原因，并提供“重试”和联系服务商客服的按钮；刷新后保留所选服务器。详情：[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)。
 
 ## 如何理解延迟数值
 

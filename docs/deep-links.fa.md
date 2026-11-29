@@ -10,7 +10,7 @@
 
 مثال‌های موبایل این صفحه مربوط به iOS 2.2.0 و Android APK 2.2.0 (2107) است؛ استاندارد `add/` در ادامه به iOS 2.5 یا جدیدتر نیاز دارد. پشتیبانی همهٔ فرمان‌ها را برای macOS فرض نکنید؛ [سازگاری پلتفرم‌ها](compatibility.fa.md) را ببینید.
 
-**Windows:** DoDo برای Windows 1.0.0 (بتا) هنوز پیوندهایی مانند `dodoapp://…` را باز نمی‌کند. از کاربران Windows بخواهید پیوند اشتراک یا کلید را کپی کنند و در صفحهٔ اصلی DoDo بچسبانند. باز کردن DoDo با پیوند برای یکی از به‌روزرسانی‌های Windows در دست آماده‌سازی است. [DoDo برای Windows](windows.fa.md) · [انتشار در GitHub](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [راهنمای سایت](https://dodoproxy.app/windows/)
+**Windows:** از DoDo برای Windows 1.0.1 (بتا)، پیوندهای `dodoapp://` از مرورگر و تلگرام DoDo را باز می‌کنند و کلید را اضافه می‌کنند. پیوند هرگز VPN را روشن نمی‌کند. نسخهٔ 1.0.0 خودش به 1.0.1 به‌روز می‌شود. [DoDo برای Windows](windows.fa.md) · [انتشار در GitHub](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [راهنمای سایت](https://dodoproxy.app/fa/windows/)
 
 ## پیوند پیشنهادی برای وارد کردن
 

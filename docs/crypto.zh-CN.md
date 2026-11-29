@@ -6,7 +6,7 @@
 
 **crypt1 加密用户的 HTTPS 源地址，AGE1 加密服务器响应体。** 两者相互独立，不要求对方存在，也不需要付费方案或 `providerid`。
 
-本文以 iOS 2.2.0 和 Android APK 2.2.0 (2107) 为基准。Android 请使用剪贴板或手动输入：部分 HUAWEI 设备对密集 crypt1 二维码的识别存在已知限制。不要据此假设已发布 macOS 版本具有相同支持，新 Mac 移植属于独立工作。DoDo Windows 版 1.0.0（Beta）支持在主屏幕粘贴 crypt1 链接，但 `dodoapp://` 链接暂时无法打开 Windows 版应用（[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)）。详见[兼容性](compatibility.zh-CN.md)。
+本文以 iOS 2.2.0 和 Android APK 2.2.0 (2107) 为基准。Android 请使用剪贴板或手动输入：部分 HUAWEI 设备对密集 crypt1 二维码的识别存在已知限制。不要据此假设已发布 macOS 版本具有相同支持，新 Mac 移植属于独立工作。DoDo Windows 版（Beta）支持在主屏幕粘贴 crypt1 链接；自 1.0.1 起，来自浏览器和 Telegram 的 `dodoapp://` 链接也会打开 DoDo（[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.1) · [网站安装说明](https://dodoproxy.app/zh-CN/windows/)）。详见[兼容性](compatibility.zh-CN.md)。
 
 ## 无需改动面板即可开始
 
