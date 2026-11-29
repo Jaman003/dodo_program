@@ -16,7 +16,7 @@
 | Shadowsocks | `ss://`、Xray JSON | 常见 SIP002 / Base64 形式；加密算法取决于核心，不支持 URI 中的外部插件 |
 | Hysteria2 | `hy2://`、`hysteria2://`、兼容的 Xray JSON | 第 2 版；支持兼容格式的 Salamander 和 hopping 参数 |
 | SOCKS5 | `socks://`、`socks5://`、Xray JSON | 支持有或无用户名/密码；SOCKS 本身不提供传输加密 |
-| 标准 WireGuard | `wg://`、`wireguard://` | 有限支持：URI 参数或 URI 内的 Base64 wg-quick 配置；不支持任意多 peer 文件或 AmneziaWG 扩展 |
+| 标准 WireGuard | `wg://`、`wireguard://` | 有限支持：URI 参数或 URI 内的 Base64 wg-quick 配置；不支持任意多 peer 文件或 AmneziaWG 扩展。自 iOS 2.5.2 起，iPhone 不再支持 WireGuard 密钥 |
 | AmneziaWG、TUIC、SSR、Hysteria v1 | 各自的链接格式 | iOS 不支持；不会将 AmneziaWG 转换成标准 WireGuard |
 
 兼容的完整 JSON 可以包含辅助 HTTP、SOCKS 和 WireGuard 出站，但不代表任意对应 URI 都能单独导入。
@@ -44,7 +44,7 @@
 
 - 无效的证书 pin、不支持的强制 ECH 要求、绕过证书验证的请求会使该 URI 被拒绝，而不会降低 TLS 验证强度。
 - 兼容的完整 JSON 可携带 TLS 分片，包括 `freedom.settings.fragment`；应用没有独立分片编辑器。
-- 已准备的 **iOS 2.2.2（113）**增加兼容的 `fm`、`fragment`、`fragmentPackets` / `fragmentLength` / `fragmentInterval` 及文档列出的 `fragmentation-*` HTTP 响应头。完整 JSON 优先，掩码不叠加，TLS 验证不降低，也不会自动对 Hysteria 应用 TCP 分片。构建已上传至 App Store Connect 以供处理，尚未提交 App Review。[详情与状态](ios-2.2.2.zh-CN.md)。
+- 已在 App Store 上架的 **iOS 2.2.2**（113）增加兼容的 `fm`、`fragment`、`fragmentPackets` / `fragmentLength` / `fragmentInterval` 及文档列出的 `fragmentation-*` HTTP 响应头。完整 JSON 优先，掩码不叠加，TLS 验证不降低，也不会自动对 Hysteria 应用 TCP 分片。[详情](ios-2.2.2.zh-CN.md)。
 - `flow`、mux、套接字和传输设置必须匹配服务器与核心。支持 VLESS 不代表保证所有 Vision / REALITY / XHTTP 组合可用。
 - 导入成功不能证明服务器可达。[HTTP 测试与诊断日志](diagnostics.zh-CN.md)可帮助区分加载、认证和网络故障。
 

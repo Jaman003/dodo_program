@@ -16,7 +16,7 @@ A protocol name alone does not guarantee compatibility. The protocol, transport,
 | Shadowsocks | `ss://`, Xray JSON | Common SIP002 / Base64 forms; cipher support depends on the core. External URI plugins are not supported |
 | Hysteria2 | `hy2://`, `hysteria2://`, compatible Xray JSON | Version 2; Salamander and hopping parameters in the supported format |
 | SOCKS5 | `socks://`, `socks5://`, Xray JSON | With or without username/password. SOCKS alone does not add transport encryption |
-| Plain WireGuard | `wg://`, `wireguard://` | Limited: URI parameters or a Base64 wg-quick profile inside the URI. Not arbitrary multi-peer files or AmneziaWG extensions |
+| Plain WireGuard | `wg://`, `wireguard://` | Limited: URI parameters or a Base64 wg-quick profile inside the URI. Not arbitrary multi-peer files or AmneziaWG extensions. Since iOS 2.5.2, WireGuard keys are no longer supported on iPhone |
 | AmneziaWG, TUIC, SSR, Hysteria v1 | Their own schemes | Not supported in iOS; AmneziaWG is not converted into plain WireGuard |
 
 Compatible full JSON may include auxiliary HTTP, SOCKS and WireGuard outbounds. That does not make arbitrary standalone URI schemes importable.
@@ -44,7 +44,7 @@ Use the actual values configured on your server. For nested transport settings, 
 
 - Invalid certificate pins, unsupported mandatory ECH requirements and certificate-verification bypass requests cause rejection of that URI, not weakened TLS checks.
 - Compatible full JSON can carry TLS fragmentation, including `freedom.settings.fragment`. There is no dedicated fragmentation editor.
-- Prepared **iOS 2.2.2 (113)** adds compatible `fm`, `fragment`, `fragmentPackets` / `fragmentLength` / `fragmentInterval` and the documented `fragmentation-*` HTTP headers. Complete JSON takes precedence; masks are not stacked, TLS is not weakened and automatic TCP fragmentation is not applied to Hysteria. The build is uploaded to App Store Connect for processing, not yet submitted to App Review. [Details and status](ios-2.2.2.md).
+- **iOS 2.2.2 (113)**, now on the App Store, adds compatible `fm`, `fragment`, `fragmentPackets` / `fragmentLength` / `fragmentInterval` and the documented `fragmentation-*` HTTP headers. Complete JSON takes precedence; masks are not stacked, TLS is not weakened and automatic TCP fragmentation is not applied to Hysteria. [Details](ios-2.2.2.md).
 - Supported `flow`, mux, socket and transport settings must match the server and core. “VLESS supported” does not certify every Vision / REALITY / XHTTP combination.
 - Importing a profile does not prove its server is reachable. [HTTP tests and diagnostic logs](diagnostics.md) help separate loading, authentication and connectivity failures.
 

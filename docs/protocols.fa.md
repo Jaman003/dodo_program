@@ -18,7 +18,7 @@
 | Shadowsocks | `ss://`، Xray JSON | شکل‌های رایج SIP002 / Base64؛ رمزها به هسته وابسته‌اند؛ افزونهٔ خارجی در URI پشتیبانی نمی‌شود |
 | Hysteria2 | `hy2://`، `hysteria2://`، Xray JSON سازگار | نسخهٔ ۲؛ Salamander و پارامترهای hopping در قالب پشتیبانی‌شده |
 | SOCKS5 | `socks://`، `socks5://`، Xray JSON | با یا بدون نام و رمز؛ SOCKS به‌تنهایی انتقال را رمزنگاری نمی‌کند |
-| WireGuard معمولی | `wg://`، `wireguard://` | محدود: پارامترهای URI یا پروفایل wg-quick به‌صورت Base64 داخل URI؛ نه فایل دلخواه چند-peer و نه افزونه‌های AmneziaWG |
+| WireGuard معمولی | `wg://`، `wireguard://` | محدود: پارامترهای URI یا پروفایل wg-quick به‌صورت Base64 داخل URI؛ نه فایل دلخواه چند-peer و نه افزونه‌های AmneziaWG. از iOS 2.5.2، کلیدهای WireGuard روی iPhone دیگر پشتیبانی نمی‌شوند |
 | AmneziaWG، TUIC، SSR، Hysteria v1 | طرح‌های اختصاصی آن‌ها | در iOS پشتیبانی نمی‌شوند؛ AmneziaWG به WireGuard عادی تبدیل نمی‌شود |
 
 JSON کامل سازگار می‌تواند خروجی کمکی HTTP، SOCKS یا WireGuard داشته باشد؛ این به معنی امکان واردکردن هر طرح URI به‌طور مستقل نیست.
@@ -46,7 +46,7 @@ JSON کامل سازگار می‌تواند خروجی کمکی HTTP، SOCKS ی
 
 - pin نامعتبر گواهی، الزام ECH پشتیبانی‌نشده یا درخواست دورزدن اعتبارسنجی گواهی باعث رد آن URI می‌شود، نه کاهش امنیت TLS.
 - JSON کامل سازگار می‌تواند fragmentation در TLS، از جمله `freedom.settings.fragment`، داشته باشد؛ ویرایشگر مستقل fragmentation وجود ندارد.
-- در بیلد آماده‌شدهٔ **iOS 2.2.2 (113)**، پارامترهای سازگار `fm`، `fragment`، `fragmentPackets` / `fragmentLength` / `fragmentInterval` و هدرهای مستند HTTP به شکل `fragmentation-*` اضافه شده‌اند. JSON کامل اولویت دارد؛ ماسک‌ها روی هم قرار نمی‌گیرند، TLS ضعیف نمی‌شود و قطعه‌بندی خودکار TCP روی Hysteria اعمال نمی‌شود. بیلد برای پردازش در App Store Connect بارگذاری شده، اما هنوز به App Review ارسال نشده است. [جزئیات و وضعیت](ios-2.2.2.fa.md).
+- در **iOS 2.2.2 (113)** که اکنون در App Store است، پارامترهای سازگار `fm`، `fragment`، `fragmentPackets` / `fragmentLength` / `fragmentInterval` و هدرهای مستند HTTP به شکل `fragmentation-*` اضافه شده‌اند. JSON کامل اولویت دارد؛ ماسک‌ها روی هم قرار نمی‌گیرند، TLS ضعیف نمی‌شود و قطعه‌بندی خودکار TCP روی Hysteria اعمال نمی‌شود. [جزئیات](ios-2.2.2.fa.md).
 - مقادیر `flow`، mux، سوکت و انتقال باید با سرور و هسته سازگار باشند. پشتیبانی VLESS تضمین همهٔ ترکیب‌های Vision / REALITY / XHTTP نیست.
 - واردکردن موفق، دسترس‌پذیری سرور را ثابت نمی‌کند. [آزمایش HTTP و لاگ تشخیصی](diagnostics.fa.md) به تفکیک خطای دریافت، احراز هویت و شبکه کمک می‌کنند.
 
