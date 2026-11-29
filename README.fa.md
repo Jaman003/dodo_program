@@ -19,6 +19,8 @@
 <a href="https://apps.apple.com/app/id6759006686"><img src="media/mac-app-store.svg" width="210" alt="macOS — Mac App Store" /></a>
 </p>
 
+**Windows 10 و 11 · بتا:** [دریافت DoDo برای Windows 1.0.0](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.0/dodo-setup-1.0.0.exe) · [انتشار در GitHub](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [راهنمای سایت (به روسی)](https://dodoproxy.app/windows/)
+
 [وب‌سایت](https://dodoproxy.app/) · [مستندات](docs/README.fa.md) · [تغییرات](docs/updates-feedback.fa.md) · [بازخورد](https://dodoproxy.app/feedback/)
 
 </div>
@@ -36,13 +38,25 @@
 | iPhone و iPad | [App Store](https://apps.apple.com/app/id6759006686) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=app.dodo.jaman) · [APK امضاشده در GitHub](https://github.com/Jaman003/dodo_program/releases/latest/download/DoDo-Android.apk) · [دریافت پشتیبان](https://dodoproxy.app/#download) |
 | Mac | [Mac App Store](https://apps.apple.com/app/id6759006686) |
-| Windows | نسخه به‌روز در حال آماده‌سازی است |
+| Windows | **نسخهٔ آزمایشی (بتا) 1.0.0:** [نصب‌کننده در GitHub](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.0/dodo-setup-1.0.0.exe) · [صفحهٔ انتشار](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [راهنمای سایت (به روسی)](https://dodoproxy.app/windows/) |
 
 اگر DoDo را از Google Play نصب کرده‌اید، آن را از همان فروشگاه به‌روز کنید. امضای APK دریافتی از سایت ممکن است متفاوت باشد. **برای رفع ناسازگاری امضا، برنامه و اطلاعات خود را حذف نکنید.**
 
-### iOS 2.2.2 در حال آماده‌سازی است
+**DoDo برای Windows 1.0.0 نسخهٔ آزمایشی (بتا)** برای Windows 10 و 11 (۶۴ بیتی) است. نصب‌کننده هنوز امضای دیجیتال توسعه‌دهنده ندارد؛ برای همین ممکن است Windows SmartScreen پنجرهٔ «Windows protected your PC» (Windows از رایانهٔ شما محافظت کرد) را نشان دهد: روی «More info» (اطلاعات بیشتر) و سپس «Run anyway» (در هر صورت اجرا شود) کلیک کنید. امضا همراه با انتشار در Microsoft Store اضافه می‌شود. نصب، امکانات و حذف برنامه در [راهنمای Windows](docs/windows.fa.md) آمده است.
 
-بیلد **2.2.2 (113)** در ۱۲ نوامبر ۲۰۲۶ برای پردازش در App Store Connect بارگذاری شده، اما هنوز به App Review ارسال نشده و عرضه در فروشگاه اعلام نشده است. JSON کامل با `env` / `version`، بررسی HTTP پروفایل، DNS و پارامترهای سازگار FinalMask / قطعه‌بندی بهبود یافته‌اند. [تغییرات و محدودیت‌ها](docs/ios-2.2.2.fa.md). Android، macOS و Windows با این به‌روزرسانی تغییر نمی‌کنند.
+### تازه‌ها
+
+- **iPhone و iPad: DoDo 2.5.4 در App Store** (بیلد 127، ۲۶ نوامبر ۲۰۲۶). از نسخهٔ 2.5، DoDo با هستهٔ جدید ما بر پایهٔ Xray (بتا) کار می‌کند و دستیار DoDo، کانال پشتیبان DoDo، Kill Switch، ویجت‌ها و پینگ سریع‌تر دارد. در 2.5.4 درخواست‌های DNS در پروفایل‌هایی که ارائه‌دهنده DNS را تفکیک می‌کند دیگر از کنار VPN عبور نمی‌کنند، «انتخاب خودکار» سروری را که در دسترس نیست کنار می‌گذارد و تنظیمات بیشتری از سرورهای پنل Remnawave پشتیبانی می‌شود.
+- **Windows: DoDo برای Windows 1.0.0، نسخهٔ آزمایشی (بتا)** (۲۹ نوامبر ۲۰۲۶). همان کلیدها و اشتراک‌های iPhone و Mac، هستهٔ جدید ما بر پایهٔ Xray (بتا)، Kill Switch، محافظت در برابر نشت DNS و IPv6 و تونل تفکیکی برای هر برنامه. [راهنمای Windows](docs/windows.fa.md) · [انتشار در GitHub](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [راهنمای سایت (به روسی)](https://dodoproxy.app/windows/)
+
+جزئیات در [تغییرات نسخه‌ها](docs/updates-feedback.fa.md) آمده است.
+
+### در دست آماده‌سازی
+
+- DoDo برای iOS 2.5.5 در حال آزمایش است: اتصال سریع‌تر، اصلاحات پس از تغییر شبکه و برای برنامه‌هایی که با نام دامنه وصل می‌شوند، و راهنمایی هنگام رسیدن به سقف دستگاه‌ها.
+- به‌روزرسانی DoDo برای Mac روی هستهٔ جدید، همراه با Kill Switch، در حال بررسی Apple است.
+- نسخهٔ جدید DoDo برای Android در حال توسعه است.
+- Windows: پیوندهایی که DoDo را باز می‌کنند، انتقال اشتراک به نشانی پشتیبان، تنظیمات و مرتب‌سازی پینگ، و سپس انتشار در Microsoft Store با نصب‌کنندهٔ امضاشده.
 
 ## امکانات روزمره
 
@@ -52,6 +66,7 @@
 - **تنظیم مسیرها:** مسیریابی و DNS، داده‌های GeoIP/GeoSite داخلی و بررسی به‌روزرسانی آن‌ها.
 - **اطلاعات موردنیاز:** وضعیت کلید، تاریخ انقضا، حجم مجاز و زمان به‌روزرسانی، در صورت ارسال از طرف ارائه‌دهنده.
 - **کنترل برنامه:** اشتراک‌گذاری QR تنظیمات، گزارش‌های زنده عیب‌یابی و بازنشانی تنظیمات.
+- **محافظت مداوم:** اگر VPN ناگهان قطع شود، Kill Switch ترافیک را مسدود می‌کند (iPhone و iPad از نسخهٔ 2.5 و Windows).
 - **ظاهر دلخواه:** پوسته روشن و تیره و مجموعه آواتارهای DoDo.
 
 VLESS / REALITY، VMess، Trojan، Shadowsocks، Hysteria2 و SOCKS5 در [راهنمای پروتکل‌ها](docs/protocols.fa.md) توضیح داده شده‌اند. پشتیبانی از ترنسپورت‌ها، WireGuard و تنظیمات پیشرفته در همه پلتفرم‌ها یکسان نیست؛ [جدول سازگاری](docs/compatibility.fa.md) را ببینید.
@@ -73,6 +88,11 @@ DoDo Ping مقدار تخمینی نشان می‌دهد، نه تأخیر خا�
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/macos-dark.jpg" />
   <img src="media/macos-light.jpg" width="900" alt="DoDo روی macOS با سرورهای نمایشی" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/windows-dark.jpg" />
+  <img src="media/windows-light.jpg" width="900" alt="DoDo روی Windows با کلید و سرورهای نمایشی" />
 </picture>
 
 <div dir="rtl">

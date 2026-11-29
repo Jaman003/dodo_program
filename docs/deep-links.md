@@ -6,7 +6,9 @@
 
 Use `dodoapp://import?url=…` to open DoDo and offer to add a user's configuration. A deep link is not an account login and does not create VPN access: your service must already have issued a valid URL to that user.
 
-The mobile examples below describe iOS 2.2.0 and Android APK 2.2.0 (2107). Do not assume every command is available on macOS or Windows; see [platform compatibility](compatibility.md).
+The mobile examples below describe iOS 2.2.0 and Android APK 2.2.0 (2107); the `add/` standard below needs iOS 2.5 or later. Do not assume every command is available on macOS; see [platform compatibility](compatibility.md).
+
+**Windows:** DoDo for Windows 1.0.0 (beta) does not open links such as `dodoapp://…` yet. Ask Windows users to copy the subscription link or key and paste it on the DoDo home screen. Opening DoDo from links is planned for a Windows update. [DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)
 
 ## Recommended import link
 
@@ -24,6 +26,24 @@ The source URL in this example is `https://example.com/sub/demo-token`. It is a 
 | `dodoapp://crypt1/<JWE>` | DoDo protected-link import; see [crypt1 and AGE1](crypto.md). |
 
 Use a complete HTTPS URL for provider integrations. Do not send conflicting `url` and `link` parameters, two copies of the same parameter, or another app command as the import target.
+
+## The add/ link standard (iOS 2.5 and later)
+
+Starting with DoDo APP 2.5 for iOS, the standard link for adding a subscription is `dodoapp://add/<SUBSCRIPTION_LINK>`, and the short one is `dodo://add/<SUBSCRIPTION_LINK>`. The subscription link follows `add/` as is, without percent-encoding. Remnawave's subscription page and other panels use this form for app buttons.
+
+```text
+dodoapp://add/https://example.com/sub/demo-token
+dodo://add/https://example.com/sub/demo-token
+```
+
+| Form | Meaning |
+|---|---|
+| `dodoapp://add/<SUBSCRIPTION_LINK>` · `dodo://add/<SUBSCRIPTION_LINK>` | Adds the subscription. Everything after `add/` is the whole subscription address, including its `?` and `#`. |
+| `dodoapp://add?url=…` | Also works: the subscription address goes in the `url` parameter. |
+| `dodoapp://add/vless://…` | A single server link (`vless://`, `trojan://` and other supported ones) is accepted the same way. |
+| `dodoapp://add/dodoapp://crypt1/…` | A protected crypt1 link is accepted the same way. |
+
+The links in the previous section keep working unchanged: `dodoapp://import?url=…`, `dodoapp://import-sub?url=…` and `dodoapp://crypt1/…`. iOS 2.2.2 and older do not handle `add` links, and on Android APK 2.2.0 (2107) use `dodoapp://import?url=…`; keep `import` for users who have not updated. The slash form applies only to `add`: `dodoapp://import/…` and `dodo://import` work in no version.
 
 ## Encode each wrapper once
 
@@ -45,9 +65,9 @@ Avoid using `application/x-www-form-urlencoded` rules that turn an unescaped `+`
 
 | Form | What to do |
 |---|---|
-| `dodoapp://add/<URL>` | Do not use. `add` is not a documented import command. |
+| `dodoapp://add/<URL>` | Supported starting with DoDo 2.5 for iOS; see the `add/` standard above. Older iOS versions and Android APK 2.2.0 (2107) need `import?url=…`. |
 | `dodoapp://import/<URL>` | Do not use the path-style form. Replace it with `import?url=` and encode the target once. |
-| `dodo://import…` | Not supported for configuration import. The `dodo` scheme is used for routing commands below. |
+| `dodo://import…` | Not supported for configuration import. The short `dodo` scheme is used for `dodo://add/…` (iOS 2.5 and later) and the routing commands below. |
 | `happ://…`, including `happ://crypto…` | Not DoDo commands. Temporary HTTP/JSON format compatibility does not register another app's scheme or decrypt its private format. |
 
 Do not generate two entries with the same `dodo` key in a bot's client map: one may overwrite the other. Keep a single recommended template.

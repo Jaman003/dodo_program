@@ -6,11 +6,11 @@
 
 DoDo 的各平台不会同时获得所有功能。成功导入、实际 VPN 连接成功和应用商店发布是三个独立的检查结果。
 
-下表以 **iOS 2.2.0** 和 **Android APK 2.2.0 (2107)** 为功能基准。**2026 年 11 月 11 日**检查的 App Store 页面显示 **iOS 2.2.1**，于 11 月 9 日发布，最低要求为 iOS 15。其更新说明包含密钥添加/更新以及部分完整 JSON 导入改进，不代表所有更新的服务商集成功能已经发布。
+除非某行另有说明，下表以 **iOS 2.2.0** 和 **Android APK 2.2.0 (2107)** 为功能基准。此后已发布 iOS **2.2.2（113）**（2026 年 11 月 12 日）、iOS **2.5.2（124）**（11 月 25 日）和当前的 iOS **2.5.4（127）**（11 月 26 日）——两个 2.5 版本都使用我们基于 Xray 的新内核（Beta）——以及 2026 年 11 月 29 日发布的 **DoDo Windows 版 1.0.0** 测试版（Beta）。iOS 应用要求 iOS 15 或更新版本。更新的版本号本身不代表所有服务商集成功能都已发布，请参阅[版本历史](updates-feedback.zh-CN.md)。
 
-## 已准备的 iOS 2.2.2（113）
+## iOS 2.2.2（113）
 
-构建已于 2026 年 11 月 12 日上传至 App Store Connect 以供处理。**尚未提交 App Review，也尚未宣布在 App Store 上线。**下方基准功能表不代表此次更新已正式发布。
+该版本已在 App Store 上架。下表列出为其记录的支持边界；[说明页面](ios-2.2.2.zh-CN.md)写于发布之前，作为历史记录保留。
 
 | iOS 2.2.2 改进 | 支持边界 |
 | --- | --- |
@@ -20,37 +20,41 @@ DoDo 的各平台不会同时获得所有功能。成功导入、实际 VPN 连�
 | FakeDNS | 明确配置、使用标准地址池的兼容方案；不支持其单独 HTTP 检查，也不支持 Lua |
 | FinalMask / 分片 | 兼容 URI 和真实成功的 HTTP 响应头；完整 JSON 优先，不自动叠加掩码 |
 
-[构建详情与限制](ios-2.2.2.zh-CN.md)。Android APK **2.2.0（2107）**及 macOS / Windows 发布状态不变，TLS 验证不会降低。
+[构建详情与限制](ios-2.2.2.zh-CN.md)。这些说明仅适用于 iOS，TLS 验证不会降低。
 
 ## 平台
 
 | 平台 | 发布与文档范围 |
 | --- | --- |
-| iPhone / iPad | App Store 版本，支持 iOS 15+。部分系统功能需要更新的系统或兼容硬件。当前版本请以商店为准。 |
-| Android | 本文记录的可下载 APK 为 2.2.0 (2107)。Google Play 发布是独立步骤。从 Google Play 安装的应用请通过商店更新，签名可能不同。不要为了强行安装 APK 删除密钥或应用数据。 |
-| macOS | 已发布的 Mac 版本与新的原生 Mac 版本功能不同。原生设计和核心更新单独准备，不能将未发布功能视为 Mac App Store 已有功能。 |
-| Windows | 准备中，目前没有可承诺功能对等的公开版本。 |
+| iPhone / iPad | App Store 版本，支持 iOS 15+。当前版本为 2.5.4（127），使用我们基于 Xray 的新内核（Beta）。部分系统功能需要更新的系统或兼容硬件；小组件和 Live Activity 需要 iOS 16.1。 |
+| Android | 本文记录的可下载 APK 为 2.2.0 (2107)。Google Play 发布是独立步骤。从 Google Play 安装的应用请通过商店更新，签名可能不同。不要为了强行安装 APK 删除密钥或应用数据。新版 DoDo Android 正在开发中。 |
+| macOS | Mac App Store，与 iPhone 共用同一应用页面。基于 Xray 的新内核、带 Kill Switch 的更新正在接受 Apple 审核；在其发布之前，不要认为 Mac App Store 版本已包含这些功能。 |
+| Windows | DoDo Windows 版 1.0.0 测试版（Beta），适用于 Windows 10 和 11（64 位）。从 GitHub 下载，安装程序尚未进行代码签名。[Windows 版指南](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)。 |
 
 下载链接和发布公告见[网站](https://dodoproxy.app/)。报告问题时，请提供实际安装的版本。
 
 ## 导入、路由与日常使用
 
-「有限支持」指文档所列的格式和限制，并非支持所有可能的配置。
+「有限支持」指文档所列的格式和限制，并非支持所有可能的配置。Windows 列中的短横线（—）表示该功能尚未在 Windows 1.0.0 中记录，请勿假定其可用。
 
 | 功能 | iOS 基准版本 | Android APK 基准版本 | macOS | Windows |
 | --- | --- | --- | --- | --- |
-| URI / Base64 / 完整 Xray JSON | 可用，需要配置校验 | 可用，保留完整关联配置 | 需检查已安装版本和配置 | 准备中 |
-| 完整 JSON 路由与负载均衡 | 支持兼容配置，不拆成独立出站条目 | 支持已识别的主协议和依赖 | 新原生实现单独发布 | 准备中 |
-| DoDo crypt1 / 面向 DoDo 的 AGE1 | 可用 | 可用剪贴板和手动输入；部分 HUAWEI 对密集 crypt1 QR 的识别仍不可靠 | 尚未确认新版 Mac 移植已发布 | 已计划 |
-| `fallback-url` | 从成功响应提前取得备用地址后可用 | 可用，必须提前取得备用地址 | 已记录的已发布 Mac 基准版本不可用 | 准备中 |
-| 密钥元数据与 `profile-update-interval` | 可用 | 可用 | 检查已安装版本 | 准备中 |
-| Routing / autorouting / 内置地理数据 | 可用，有格式与检查间隔限制 | 可用，检查间隔不同 | 不应假定与移动端相同 | 准备中 |
-| TCP、DoDo Ping、HTTP GET、HTTP HEAD、ICMP | 可用 | 可用，检查方式取决于配置 | 检查已安装版本 | 准备中 |
-| MTU 与 IPv4 / IPv6 偏好 | 可用 | 可用 | 检查已安装版本 | 准备中 |
-| 实时日志、QR 分享、确认后重置 | 可用 | 可用，上述 crypt1 相机限制仍适用 | 检查已安装版本和界面 | 准备中 |
-| 经同意的技术错误报告 | 可用，覆盖范围有限 | 可用，覆盖范围有限 | 移动端支持不代表 Mac 已支持 | 准备中 |
+| URI / Base64 / 完整 Xray JSON | 可用，需要配置校验 | 可用，保留完整关联配置 | 需检查已安装版本和配置 | 与 iPhone 和 Mac 使用相同的密钥和订阅；可在主屏幕粘贴链接 |
+| 完整 JSON 路由与负载均衡 | 支持兼容配置，不拆成独立出站条目 | 支持已识别的主协议和依赖 | 新原生实现单独发布 | — |
+| DoDo crypt1 / 面向 DoDo 的 AGE1 | 可用 | 可用剪贴板和手动输入；部分 HUAWEI 对密集 crypt1 QR 的识别仍不可靠 | 尚未确认新版 Mac 移植已发布 | 可在主屏幕粘贴 crypt1 链接；`dodoapp://` 链接暂时无法打开应用 |
+| `fallback-url` | 从成功响应提前取得备用地址后可用 | 可用，必须提前取得备用地址 | 已记录的已发布 Mac 基准版本不可用 | — |
+| 密钥元数据与 `profile-update-interval` | 可用 | 可用 | 检查已安装版本 | — |
+| Routing / autorouting / 内置地理数据 | 可用，有格式与检查间隔限制 | 可用，检查间隔不同 | 不应假定与移动端相同 | — |
+| TCP、DoDo Ping、HTTP GET、HTTP HEAD、ICMP | 可用 | 可用，检查方式取决于配置 | 检查已安装版本 | 服务器延迟检测和“最快的服务器”；延迟检测设置正在准备 |
+| MTU 与 IPv4 / IPv6 偏好 | 可用 | 可用 | 检查已安装版本 | 网络设置中的 MTU 和首选 IP |
+| 实时日志、QR 分享、确认后重置 | 可用 | 可用，上述 crypt1 相机限制仍适用 | 检查已安装版本和界面 | — |
+| 经同意的技术错误报告 | 可用，覆盖范围有限 | 可用，覆盖范围有限 | 移动端支持不代表 Mac 已支持 | — |
 
 面向所有客户启用功能前，请阅读[集成](integration.zh-CN.md)、[协议](protocols.zh-CN.md)、[路由](routing.zh-CN.md)、[加密链接](crypto.zh-CN.md)、[备用地址](fallback.zh-CN.md)和[诊断](diagnostics.zh-CN.md)。
+
+## DoDo Windows 版 1.0.0（Beta）
+
+除上表各行外，Windows 测试版还提供 Kill Switch、DNS 与 IPv6 泄漏防护、按程序分流（走 VPN、不走 VPN 或阻止）、托盘图标、开机自启、启动时自动连接、保留密钥和设置的自动更新，以及深色和浅色主题。Windows 版不包含在本地网络中共享 VPN 和将订阅发送到电视的功能。可打开 DoDo 的链接（`dodoapp://…`）暂时无法打开 Windows 版应用，请在主屏幕粘贴链接。详情：[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)。
 
 ## 如何理解延迟数值
 
@@ -67,6 +71,7 @@ Hysteria 使用 UDP，不适合普通 TCP 检查；支持时会通过配置进�
 
 - Android 保留 AmneziaWG，**iOS 不支持**。它不会转换为普通 WireGuard，也不应假定新的原生 Mac 版本包含它。
 - 普通 WireGuard 仅支持文档所列的 URI/配置形式，不代表支持任意 peer 布局或 Amnezia 扩展。
+- 自 iOS 2.5.2 起，iPhone 不再支持 WireGuard 密钥：应用使用 Xray 协议。
 - 完整 JSON 支持并不代表手机可运行任意 Xray 服务器配置。服务入站和启动设置可能需要适配；协议、传输、核心版本和地理数据分类仍然重要。
 - iPhone 的 Live Activity / Dynamic Island 需要 iOS 16.1+、兼容设备、相应权限以及启用 DoDo 设置。支持 iOS 15 不代表包含这些系统功能。
 - QR 扫描需要相机权限。对于较长的加密链接，手动输入和剪贴板是有用的替代方式。

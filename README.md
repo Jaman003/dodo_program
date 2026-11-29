@@ -19,6 +19,8 @@
 <a href="https://apps.apple.com/app/id6759006686"><img src="media/mac-app-store.svg" width="210" alt="macOS — Mac App Store" /></a>
 </p>
 
+**Windows 10 and 11 · beta:** [Download DoDo for Windows 1.0.0](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.0/dodo-setup-1.0.0.exe) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [Website guide (in Russian)](https://dodoproxy.app/windows/)
+
 [Website](https://dodoproxy.app/) · [Documentation](docs/README.md) · [Updates](docs/updates-feedback.md) · [Feedback](https://dodoproxy.app/feedback/)
 
 </div>
@@ -34,13 +36,25 @@ Add your connection keys, choose a server and keep an eye on your connection. Do
 | iPhone and iPad | [App Store](https://apps.apple.com/app/id6759006686) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=app.dodo.jaman) · [Signed APK on GitHub](https://github.com/Jaman003/dodo_program/releases/latest/download/DoDo-Android.apk) · [Backup download](https://dodoproxy.app/#download) |
 | Mac | [Mac App Store](https://apps.apple.com/app/id6759006686) |
-| Windows | An updated release is being prepared |
+| Windows | **Test version (beta) 1.0.0:** [Installer on GitHub](https://github.com/Jaman003/dodo_program/releases/download/windows-v1.0.0/dodo-setup-1.0.0.exe) · [Release page](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [Website guide (in Russian)](https://dodoproxy.app/windows/) |
 
 If you installed DoDo through Google Play, update it through the store. A directly downloaded APK may use a different signing key. **Do not uninstall the app or delete its data to work around a signature mismatch.**
 
-### iOS 2.2.2 is being prepared
+**DoDo for Windows 1.0.0 is a test version (beta)** for Windows 10 and 11, 64-bit. The installer is not code-signed yet, so Windows SmartScreen may show “Windows protected your PC”: click **More info**, then **Run anyway**. Signing comes with the Microsoft Store release. Installation, features and removal are described in the [Windows guide](docs/windows.md).
 
-Build **2.2.2 (113)** was uploaded to App Store Connect for processing on 12 November 2026; it has not been submitted to App Review or announced as available in the store. It improves full JSON with `env` / `version`, profile HTTP checks, DNS and compatible FinalMask / fragmentation parameters. [Changes and limitations](docs/ios-2.2.2.md). This update does not change Android, macOS or Windows.
+### What's new
+
+- **iPhone and iPad: DoDo 2.5.4 is on the App Store** (build 127, 26 November 2026). Since version 2.5, DoDo runs on our new Xray-based core (beta) and adds the DoDo helper, the DoDo rescue channel, Kill Switch, widgets and faster ping. In 2.5.4, DNS queries no longer bypass the VPN in profiles where the provider splits DNS, Auto-select skips a server that is unavailable, and more Remnawave server settings are supported.
+- **Windows: DoDo for Windows 1.0.0, test version (beta)** (29 November 2026). The same keys and subscriptions as on iPhone and Mac, our new Xray-based core (beta), Kill Switch, DNS and IPv6 leak protection and split tunneling by program. [Windows guide](docs/windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [Website guide (in Russian)](https://dodoproxy.app/windows/)
+
+Details are in the [release history](docs/updates-feedback.md).
+
+### In the works
+
+- DoDo for iOS 2.5.5 is in testing: faster connection, fixes after a network change and for apps that connect by domain name, and a hint when the device limit is reached.
+- An update of DoDo for Mac on the new core, with Kill Switch, is in Apple review.
+- A new version of DoDo for Android is in development.
+- Windows: links that open DoDo, a subscription moving to a backup address, ping settings and sorting, then the Microsoft Store release with a code-signed installer.
 
 ## Made for everyday use
 
@@ -50,6 +64,7 @@ Build **2.2.2 (113)** was uploaded to App Store Connect for processing on 12 Nov
 - **Set your route.** Routing and DNS settings, bundled GeoIP/GeoSite data and checked updates.
 - **Find the useful details.** Configuration status, expiry date, traffic allowance and update information when supplied by your provider.
 - **Keep control.** Share a configuration QR code, view live diagnostic logs or reset the app settings.
+- **Stay protected.** Kill Switch blocks traffic if the VPN disconnects unexpectedly (iPhone and iPad from version 2.5, Windows).
 - **Make it yours.** Light and dark themes, plus the DoDo avatar collection.
 
 VLESS / REALITY, VMess, Trojan, Shadowsocks, Hysteria2 and SOCKS5 are covered in the [protocol guide](docs/protocols.md). Support for transports, WireGuard and advanced options varies by platform and profile. Check the [compatibility table](docs/compatibility.md) rather than assuming every Xray configuration is supported.
@@ -69,6 +84,11 @@ DoDo Ping is an estimated display value, not raw TCP latency. An open TCP port a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/macos-dark.jpg" />
   <img src="media/macos-light.jpg" width="900" alt="DoDo on macOS with demonstration server profiles" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/windows-dark.jpg" />
+  <img src="media/windows-light.jpg" width="900" alt="DoDo for Windows with a demonstration key and servers" />
 </picture>
 
 Screens use demonstration data. Appearance and available features differ by platform.

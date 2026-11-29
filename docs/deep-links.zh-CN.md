@@ -6,7 +6,9 @@
 
 使用 `dodoapp://import?url=…` 打开 DoDo，并让用户选择添加配置。深度链接不等于登录，也不会创建 VPN 访问权限；服务商必须先向该用户签发有效地址。
 
-下列移动端说明以 iOS 2.2.0 和 Android APK 2.2.0 (2107) 为基准。不要据此推断 macOS 或 Windows 支持所有命令，请查看[平台兼容性](compatibility.zh-CN.md)。
+下列移动端说明以 iOS 2.2.0 和 Android APK 2.2.0 (2107) 为基准；下文的 `add/` 标准需要 iOS 2.5 或更新版本。不要据此推断 macOS 支持所有命令，请查看[平台兼容性](compatibility.zh-CN.md)。
+
+**Windows**：DoDo Windows 版 1.0.0（Beta）暂时无法打开 `dodoapp://…` 这类链接。请让 Windows 用户复制订阅链接或密钥，并粘贴到 DoDo 主屏幕。通过链接打开 DoDo 的功能计划在后续 Windows 更新中提供。[DoDo Windows 版](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)
 
 ## 推荐的导入链接
 
@@ -24,6 +26,24 @@ dodoapp://import?url=https%3A%2F%2Fexample.com%2Fsub%2Fdemo-token
 | `dodoapp://crypt1/<JWE>` | 导入 DoDo 加密链接，详见 [crypt1 与 AGE1](crypto.zh-CN.md)。 |
 
 服务商集成时请使用完整 HTTPS 地址。不要同时传入相互冲突的 `url` 和 `link`、重复目标参数，也不要把其他应用命令作为导入目标。
+
+## add/ 链接标准（iOS 2.5 及更新版本）
+
+自 DoDo APP 2.5 iOS 版起，添加订阅的标准链接为 `dodoapp://add/<SUBSCRIPTION_LINK>`，短链接为 `dodo://add/<SUBSCRIPTION_LINK>`。订阅链接直接跟在 `add/` 之后，保持原样，不做百分号编码。Remnawave 的订阅页面和其他面板的应用按钮都使用这种形式。
+
+```text
+dodoapp://add/https://example.com/sub/demo-token
+dodo://add/https://example.com/sub/demo-token
+```
+
+| 形式 | 含义 |
+|---|---|
+| `dodoapp://add/<SUBSCRIPTION_LINK>` · `dodo://add/<SUBSCRIPTION_LINK>` | 添加订阅。`add/` 之后的全部内容就是完整的订阅地址，包括其中的 `?` 和 `#`。 |
+| `dodoapp://add?url=…` | 同样有效：订阅地址放在 `url` 参数中。 |
+| `dodoapp://add/vless://…` | 单个服务器链接（`vless://`、`trojan://` 及其他受支持的类型）以同样的方式接受。 |
+| `dodoapp://add/dodoapp://crypt1/…` | crypt1 加密链接以同样的方式接受。 |
+
+上一节的链接照常有效：`dodoapp://import?url=…`、`dodoapp://import-sub?url=…` 和 `dodoapp://crypt1/…`。iOS 2.2.2 及更早版本不处理 `add` 链接，Android APK 2.2.0 (2107) 请使用 `dodoapp://import?url=…`；对于尚未更新的用户，请保留 `import`。斜杠形式仅适用于 `add`：`dodoapp://import/…` 和 `dodo://import` 在任何版本中都无效。
 
 ## 每层包装只编码一次
 
@@ -45,9 +65,9 @@ const landingLink = `https://example.com/connect?url=${encodeURIComponent(deepLi
 
 | 格式 | 处理方式 |
 |---|---|
-| `dodoapp://add/<URL>` | 不要使用，`add` 不是已公布的导入命令。 |
+| `dodoapp://add/<URL>` | 自 DoDo 2.5 iOS 版起支持，见上文的 `add/` 标准。更早的 iOS 版本和 Android APK 2.2.0 (2107) 需要使用 `import?url=…`。 |
 | `dodoapp://import/<URL>` | 不要将目标放在路径中。改用 `import?url=` 并对目标编码一次。 |
-| `dodo://import…` | 不支持配置导入。`dodo` scheme 用于下文的路由命令。 |
+| `dodo://import…` | 不支持配置导入。短 scheme `dodo` 用于 `dodo://add/…`（iOS 2.5 及更新版本）和下文的路由命令。 |
 | `happ://…`，包括 `happ://crypto…` | 不是 DoDo 命令。临时 HTTP/JSON 兼容不代表注册其他应用的 scheme，也不代表能解密其私有格式。 |
 
 机器人客户端映射中只保留一个 `dodo` 项。重复字典键可能覆盖前一个模板。

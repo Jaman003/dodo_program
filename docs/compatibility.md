@@ -6,11 +6,11 @@ English · [Русский](compatibility.ru.md) · [فارسی](compatibility.f
 
 DoDo versions do not gain features at the same time. A successful import, a successful VPN connection and availability in an app store are separate checks.
 
-The feature baseline below is **iOS 2.2.0** and **Android APK 2.2.0 (2107)**. The iOS App Store listing checked on **11 November 2026** shows **2.2.1**, released on 9 November; it requires iOS 15 or later. Its release notes describe key loading/updating and some full-JSON import fixes. That does not confirm publication of every newer provider integration.
+The feature baseline below is **iOS 2.2.0** and **Android APK 2.2.0 (2107)** unless a row says otherwise. Newer releases since then: iOS **2.2.2 (113)** (12 November 2026), iOS **2.5.2 (124)** (25 November) and the current iOS **2.5.4 (127)** (26 November), both 2.5 versions on our new Xray-based core (beta), plus **DoDo for Windows 1.0.0**, a test version (beta), on 29 November 2026. The iOS app requires iOS 15 or later. A newer version number alone does not confirm publication of every provider integration; see the [release history](updates-feedback.md).
 
-## Prepared iOS 2.2.2 (113)
+## iOS 2.2.2 (113)
 
-The build was uploaded to App Store Connect for processing on 12 November 2026. **It has not been submitted to App Review or announced as available on the App Store.** The baseline tables below do not imply that this update has been published.
+This version is now on the App Store. The table lists the support boundaries documented for it; the [notes page](ios-2.2.2.md) was written before the release and is kept as history.
 
 | iOS 2.2.2 improvement | Support boundary |
 | --- | --- |
@@ -20,37 +20,41 @@ The build was uploaded to App Store Connect for processing on 12 November 2026. 
 | FakeDNS | Explicit compatible profiles with standard pools; separate HTTP checks are unavailable for them and Lua is not supported |
 | FinalMask / fragmentation | Compatible URIs and actual successful HTTP headers; full JSON takes precedence and masks are not automatically stacked |
 
-[Build details and limitations](ios-2.2.2.md). Android APK **2.2.0 (2107)** and the macOS / Windows release status are unchanged; TLS verification is not weakened.
+[Build details and limitations](ios-2.2.2.md). These notes describe iOS only; TLS verification is not weakened.
 
 ## Platforms
 
 | Platform | Release and documentation scope |
 | --- | --- |
-| iPhone / iPad | App Store release; iOS 15+. Device-specific features can require a newer OS or compatible hardware. See the store for the current release. |
-| Android | The documented downloadable APK is 2.2.0 (2107). Google Play availability is a separate release step. If installed from Google Play, update through the store: signing keys can differ. Do not delete your keys or application data to force an APK update. |
-| macOS | The published Mac build and the newer native Mac build have different feature sets. The native redesign and core update are prepared separately; do not assume an unreleased feature is in the Mac App Store build. |
-| Windows | In preparation. There is no public release to promise feature parity for yet. |
+| iPhone / iPad | App Store release; iOS 15+. The current version is 2.5.4 (127), on our new Xray-based core (beta). Device-specific features can require a newer OS or compatible hardware; widgets and Live Activity require iOS 16.1. |
+| Android | The documented downloadable APK is 2.2.0 (2107). Google Play availability is a separate release step. If installed from Google Play, update through the store: signing keys can differ. Do not delete your keys or application data to force an APK update. A new version of DoDo for Android is in development. |
+| macOS | Mac App Store, on the same app page as iPhone. An update on our new Xray-based core, with Kill Switch, is in Apple review; until it is published, do not assume its features are in the Mac App Store build. |
+| Windows | DoDo for Windows 1.0.0, a test version (beta), for Windows 10 and 11, 64-bit. Downloaded from GitHub; the installer is not code-signed yet. [Windows guide](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/). |
 
 Download links and release announcements are on [the website](https://dodoproxy.app/). Use the installed version as the starting point when reporting a problem.
 
 ## Import, routing and daily use
 
-“Limited” means the documented formats and restrictions apply, not support for every possible configuration.
+“Limited” means the documented formats and restrictions apply, not support for every possible configuration. A dash (—) in the Windows column means the feature is not documented for Windows 1.0.0 yet; do not assume it is there.
 
 | Feature | iOS baseline | Android APK baseline | macOS | Windows |
 | --- | --- | --- | --- | --- |
-| URI / Base64 / full Xray JSON | Available, with profile validation | Available; full linked profile is retained | Verify the installed Mac build and profile | In preparation |
-| Full-JSON routing and balancers | Limited to supported profiles; not flattened into separate outbounds | Limited to recognized primary protocols and dependencies | New native implementation is a separate release | In preparation |
-| DoDo crypt1 / AGE1 for DoDo | Available | Available by clipboard/manual entry; dense crypt1 QR scanning remains unreliable on some HUAWEI devices | Port to the new Mac version is not confirmed as published | Planned |
-| `fallback-url` | Available after a successful response supplies the backup | Available; backup must be learned in advance | Not available in the documented published Mac baseline | In preparation |
-| Key metadata and `profile-update-interval` | Available | Available | Check the installed release | In preparation |
-| Routing / autorouting / bundled geodata | Available with format and refresh limits | Available with different refresh intervals | Do not assume mobile parity | In preparation |
-| TCP, DoDo Ping, HTTP GET, HTTP HEAD, ICMP | Available | Available, with profile-specific fallback checks | Check the installed release | In preparation |
-| MTU and IPv4 / IPv6 preference | Available | Available | Check the installed release | In preparation |
-| Live logs, QR sharing and confirmed reset | Available | Available; crypt1 camera limitation above applies | Check the installed release and UI | In preparation |
-| Consented technical error reports | Available, with coverage limits | Available, with coverage limits | Mobile delivery is not implied | In preparation |
+| URI / Base64 / full Xray JSON | Available, with profile validation | Available; full linked profile is retained | Verify the installed Mac build and profile | Same keys and subscriptions as on iPhone and Mac; paste a link on the home screen |
+| Full-JSON routing and balancers | Limited to supported profiles; not flattened into separate outbounds | Limited to recognized primary protocols and dependencies | New native implementation is a separate release | — |
+| DoDo crypt1 / AGE1 for DoDo | Available | Available by clipboard/manual entry; dense crypt1 QR scanning remains unreliable on some HUAWEI devices | Port to the new Mac version is not confirmed as published | crypt1 links can be pasted on the home screen; `dodoapp://` links do not open the app yet |
+| `fallback-url` | Available after a successful response supplies the backup | Available; backup must be learned in advance | Not available in the documented published Mac baseline | — |
+| Key metadata and `profile-update-interval` | Available | Available | Check the installed release | — |
+| Routing / autorouting / bundled geodata | Available with format and refresh limits | Available with different refresh intervals | Do not assume mobile parity | — |
+| TCP, DoDo Ping, HTTP GET, HTTP HEAD, ICMP | Available | Available, with profile-specific fallback checks | Check the installed release | Server ping and “Fastest server”; ping settings are being prepared |
+| MTU and IPv4 / IPv6 preference | Available | Available | Check the installed release | MTU and preferred IP in network settings |
+| Live logs, QR sharing and confirmed reset | Available | Available; crypt1 camera limitation above applies | Check the installed release and UI | — |
+| Consented technical error reports | Available, with coverage limits | Available, with coverage limits | Mobile delivery is not implied | — |
 
 See [integration](integration.md), [protocols](protocols.md), [routing](routing.md), [protected links](crypto.md), [fallback addresses](fallback.md) and [diagnostics](diagnostics.md) before enabling a feature for all customers.
+
+## DoDo for Windows 1.0.0 (beta)
+
+Besides the rows above, the Windows test version has Kill Switch, DNS and IPv6 leak protection, split tunneling by program (through the VPN, without the VPN or blocked), a tray icon, start with Windows, connect on launch, automatic updates that keep keys and settings, and dark and light themes. Sharing the VPN on the local network and sending a subscription to a TV are not part of the Windows version. Links that open DoDo (`dodoapp://…`) do not open the Windows app yet; paste the link on the home screen instead. Details: [DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/).
 
 ## How to interpret ping
 
@@ -67,6 +71,7 @@ Hysteria uses UDP, so an ordinary TCP check is not suitable. DoDo uses a profile
 
 - AmneziaWG is retained on Android and is **not supported on iOS**. It is not converted to ordinary WireGuard; do not assume it is present in the new native Mac build.
 - Ordinary WireGuard support is limited to the documented URI/profile forms. “WireGuard supported” does not mean every peer layout or Amnezia extension is accepted.
+- Since iOS 2.5.2, WireGuard keys are no longer supported on iPhone: the app works with Xray protocols.
 - Full JSON support does not mean arbitrary Xray server configurations can run on a phone. Client inbounds and startup settings may need adaptation; protocol, transport, core version and geodata categories still matter.
 - On iPhone, Live Activity / Dynamic Island needs iOS 16.1+, a compatible device, permission and the DoDo setting enabled. iOS 15 support does not include these system features.
 - Camera permission is required for QR scanning. Manual input and clipboard remain useful alternatives, especially for long encrypted links.

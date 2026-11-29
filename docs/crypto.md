@@ -6,7 +6,7 @@
 
 **crypt1 encrypts a user's HTTPS source URL. AGE1 encrypts the response body.** They are independent: neither one requires the other, a paid plan, or a `providerid`.
 
-This guide describes support in iOS 2.2.0 and Android APK 2.2.0 (2107). Use clipboard or manual import on Android: dense crypt1 QR codes have a known scanning limitation on some HUAWEI devices. Do not assume support in the published macOS version; the new Mac port and Windows support are separate work. See [compatibility](compatibility.md).
+This guide describes support in iOS 2.2.0 and Android APK 2.2.0 (2107). Use clipboard or manual import on Android: dense crypt1 QR codes have a known scanning limitation on some HUAWEI devices. Do not assume support in the published macOS version; the new Mac port is separate work. DoDo for Windows 1.0.0 (beta) accepts crypt1 links pasted on its home screen, but `dodoapp://` links do not open the Windows app yet ([DoDo for Windows](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)). See [compatibility](compatibility.md).
 
 ## Start without changing your panel
 
