@@ -22,7 +22,7 @@ Android 记录指网站上的签名 APK，并不表示 Google Play 已开始新�
 
 部分 HUAWEI 设备仍可能无法识别包含受保护链接的密集二维码，请使用剪贴板或手动输入。Android 服务商动态及定向 push 尚未启用。
 
-基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在接受 Apple 审核，不能根据 iOS 版本推断其已在 Mac App Store 发布。新版 DoDo Android 正在开发中。DoDo Windows 版是从 GitHub 下载的测试版（[发布页面](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)），之后将上架 Microsoft Store 并提供代码签名的安装程序。[兼容性页面](compatibility.zh-CN.md)区分可用、部分支持和计划中的功能。服务商注册和控制台仍处于抢先体验；2.2.1 本身不能证明新的 provider-ID 统计已上线。
+基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在准备中，不能根据 iOS 版本推断其已在 Mac App Store 发布。新版 DoDo Android 正在开发中。DoDo Windows 版是从 GitHub 下载的测试版（[发布页面](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)），之后将上架 Microsoft Store 并提供代码签名的安装程序。[兼容性页面](compatibility.zh-CN.md)区分可用、部分支持和计划中的功能。服务商注册和控制台仍处于抢先体验；2.2.1 本身不能证明新的 provider-ID 统计已上线。
 
 ## 想法、错误与集成请求
 

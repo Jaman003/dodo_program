@@ -22,7 +22,7 @@ The Android entry is a signed APK release on the website, not confirmation of a 
 
 On some HUAWEI devices, dense QR codes containing protected links still may not scan. Use clipboard or manual input. Android provider stories and targeted push are not yet enabled.
 
-An update of DoDo for Mac on the new core, with Kill Switch, is in Apple review; do not infer a Mac App Store release from the iOS version. A new version of DoDo for Android is in development. DoDo for Windows is a test version downloaded from GitHub ([release page](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)); the Microsoft Store release with a code-signed installer comes later. The [compatibility page](compatibility.md) distinguishes available, partial and planned functionality. Provider registration and its console remain early access; release 2.2.1 alone does not confirm the new provider-ID reporting rollout.
+An update of DoDo for Mac on the new core, with Kill Switch, is being prepared; do not infer a Mac App Store release from the iOS version. A new version of DoDo for Android is in development. DoDo for Windows is a test version downloaded from GitHub ([release page](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/)); the Microsoft Store release with a code-signed installer comes later. The [compatibility page](compatibility.md) distinguishes available, partial and planned functionality. Provider registration and its console remain early access; release 2.2.1 alone does not confirm the new provider-ID reporting rollout.
 
 ## Ideas, bugs and integration requests
 

@@ -52,7 +52,7 @@ Details are in the [release history](docs/updates-feedback.md).
 ### In the works
 
 - DoDo for iOS 2.5.5 is in testing: faster connection, fixes after a network change and for apps that connect by domain name, and a hint when the device limit is reached.
-- An update of DoDo for Mac on the new core, with Kill Switch, is in Apple review.
+- An update of DoDo for Mac on the new core, with Kill Switch, is being prepared.
 - A new version of DoDo for Android is in development.
 - Windows: links that open DoDo, a subscription moving to a backup address, ping settings and sorting, then the Microsoft Store release with a code-signed installer.
 

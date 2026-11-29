@@ -52,7 +52,7 @@
 ### 正在准备
 
 - DoDo iOS 2.5.5 正在测试：连接更快，修复网络切换后以及按域名连接的应用出现的问题，并在达到设备数量上限时给出提示。
-- 基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在接受 Apple 审核。
+- 基于新内核、带 Kill Switch 的 DoDo Mac 版更新正在准备中。
 - 新版 DoDo Android 正在开发中。
 - Windows：可打开 DoDo 的链接、订阅迁移到备用地址、延迟检测设置与排序，之后上架 Microsoft Store 并提供代码签名的安装程序。
 

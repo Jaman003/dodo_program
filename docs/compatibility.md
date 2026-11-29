@@ -28,7 +28,7 @@ This version is now on the App Store. The table lists the support boundaries doc
 | --- | --- |
 | iPhone / iPad | App Store release; iOS 15+. The current version is 2.5.4 (127), on our new Xray-based core (beta). Device-specific features can require a newer OS or compatible hardware; widgets and Live Activity require iOS 16.1. |
 | Android | The documented downloadable APK is 2.2.0 (2107). Google Play availability is a separate release step. If installed from Google Play, update through the store: signing keys can differ. Do not delete your keys or application data to force an APK update. A new version of DoDo for Android is in development. |
-| macOS | Mac App Store, on the same app page as iPhone. An update on our new Xray-based core, with Kill Switch, is in Apple review; until it is published, do not assume its features are in the Mac App Store build. |
+| macOS | Mac App Store, on the same app page as iPhone. An update on our new Xray-based core, with Kill Switch, is being prepared; until it is published, do not assume its features are in the Mac App Store build. |
 | Windows | DoDo for Windows 1.0.0, a test version (beta), for Windows 10 and 11, 64-bit. Downloaded from GitHub; the installer is not code-signed yet. [Windows guide](windows.md) · [GitHub release](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [website guide](https://dodoproxy.app/windows/). |
 
 Download links and release announcements are on [the website](https://dodoproxy.app/). Use the installed version as the starting point when reporting a problem.

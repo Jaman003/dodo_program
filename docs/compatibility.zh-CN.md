@@ -28,7 +28,7 @@ DoDo 的各平台不会同时获得所有功能。成功导入、实际 VPN 连�
 | --- | --- |
 | iPhone / iPad | App Store 版本，支持 iOS 15+。当前版本为 2.5.4（127），使用我们基于 Xray 的新内核（Beta）。部分系统功能需要更新的系统或兼容硬件；小组件和 Live Activity 需要 iOS 16.1。 |
 | Android | 本文记录的可下载 APK 为 2.2.0 (2107)。Google Play 发布是独立步骤。从 Google Play 安装的应用请通过商店更新，签名可能不同。不要为了强行安装 APK 删除密钥或应用数据。新版 DoDo Android 正在开发中。 |
-| macOS | Mac App Store，与 iPhone 共用同一应用页面。基于 Xray 的新内核、带 Kill Switch 的更新正在接受 Apple 审核；在其发布之前，不要认为 Mac App Store 版本已包含这些功能。 |
+| macOS | Mac App Store，与 iPhone 共用同一应用页面。基于 Xray 的新内核、带 Kill Switch 的更新正在准备中；在其发布之前，不要认为 Mac App Store 版本已包含这些功能。 |
 | Windows | DoDo Windows 版 1.0.0 测试版（Beta），适用于 Windows 10 和 11（64 位）。从 GitHub 下载，安装程序尚未进行代码签名。[Windows 版指南](windows.zh-CN.md) · [GitHub 发布页](https://github.com/Jaman003/dodo_program/releases/tag/windows-v1.0.0) · [网站安装说明](https://dodoproxy.app/windows/)。 |
 
 下载链接和发布公告见[网站](https://dodoproxy.app/)。报告问题时，请提供实际安装的版本。
